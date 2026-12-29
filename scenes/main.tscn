@@ -8,7 +8,7 @@ size = Vector2(40, 40)
 [node name="Main" type="Node2D" unique_id=1442678137]
 
 [node name="Player" parent="." unique_id=711896381 instance=ExtResource("1_o5qli")]
-position = Vector2(579, 54)
+position = Vector2(506, 457)
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1204622839]
 position = Vector2(-9, 518)
@@ -21,4 +21,8 @@ offset_bottom = 40.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1303522337]
 position = Vector2(20, 20)
+shape = SubResource("RectangleShape2D_o5qli")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=1358863388]
+position = Vector2(19.518562, -34.230263)
 shape = SubResource("RectangleShape2D_o5qli")
